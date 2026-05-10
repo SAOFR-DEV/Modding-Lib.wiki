@@ -12,11 +12,11 @@ repositories {
 }
 
 dependencies {
-    modImplementation "org.triggersstudio:modding-lib:1.0.10"
+    modImplementation "org.triggersstudio:modding-lib:<version>"
 }
 ```
 
-(Replace the version with whatever's current on the [releases page](https://github.com/SAOFR-DEV/Modding-Lib/releases).)
+(Replace the <version> with whatever's current on the [releases page](https://github.com/SAOFR-DEV/Modding-Lib/releases).)
 
 ## 2. Open a screen
 
