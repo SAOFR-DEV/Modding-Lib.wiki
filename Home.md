@@ -1,4 +1,4 @@
-# SAO Modding Library
+# Modding Library
 
 A declarative, reactive UI component library for **Minecraft 1.21.4 Fabric** mods, written in **Java 21**. Build screens by composing components instead of subclassing `Screen` and writing imperative `init()` / `render()` boilerplate.
 
