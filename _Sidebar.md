@@ -5,6 +5,7 @@
 - [Concepts](Concepts)
 - [Styling](Styling)
 - [Animations](Animations)
+- [Networking](Networking)
 - [Devmode & Examples](Devmode-and-Examples)
 
 **[Components](Components)**

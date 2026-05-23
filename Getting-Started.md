@@ -4,19 +4,49 @@ This page walks you through wiring the library into a Fabric mod and putting you
 
 ## 1. Add the dependency
 
-In your `build.gradle`:
+Three artifacts ship from this repo. Most mods only need the Fabric one;
+add the Spigot one separately if you're writing a Bukkit/Paper plugin
+that talks to the mod (see [Networking](Networking)).
+
+GitHub Packages requires auth even for reads — drop a `gpr.user` /
+`gpr.key` pair in `~/.gradle/gradle.properties` (a personal access token
+with `read:packages` is enough), and the repo declaration below will
+resolve.
+
+In your **Fabric** mod's `build.gradle`:
 
 ```gradle
 repositories {
-    maven { url "https://maven.pkg.github.com/SAOFR-DEV/Modding-Lib" }
+    maven {
+        url = "https://maven.pkg.github.com/SAOFR-DEV/Modding-Lib"
+        credentials {
+            username = findProperty("gpr.user")
+            password = findProperty("gpr.key")
+        }
+    }
 }
 
 dependencies {
-    modImplementation "org.triggersstudio:modding-lib:<version>"
+    modImplementation "org.triggersstudio:moddinglib:<version>"
 }
 ```
 
-(Replace the <version> with whatever's current on the [releases page](https://github.com/SAOFR-DEV/Modding-Lib/releases).)
+In a **Spigot/Paper** plugin's `build.gradle` (only needed if your
+plugin handles ModdingLib channel messages):
+
+```gradle
+dependencies {
+    compileOnly "org.triggersstudio:moddinglib-spigot:<version>"
+}
+```
+
+…and in your `plugin.yml`:
+
+```yaml
+depend: [ModdingLib]
+```
+
+(Replace the `<version>` with whatever's current on the [releases page](https://github.com/SAOFR-DEV/Modding-Lib/releases).)
 
 ## 2. Open a screen
 

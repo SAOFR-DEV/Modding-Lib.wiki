@@ -11,6 +11,7 @@ Registered automatically by `UICommands.register()`. The command opens a screen 
 | `/demomenu` | `ExampleScreens.createTooltipScreen()` |
 | `/demomenu playerrender` | `ExampleScreens.createPlayerRenderScreen()` |
 | `/demomenu chart` | `ExampleScreens.createChartScreen()` |
+| `/demomenu gradient` | `ExampleScreens.createGradientScreen()` |
 
 > The base `/demomenu` opens the **tooltip** screen because that one's the densest demo of styling and overlay rendering. The other example screens aren't surfaced through subcommands yet — you can open them from your own keybind or command (see below).
 
@@ -50,6 +51,7 @@ The full list:
 | `createToastScreen()` | Buttons that fire info / success / warning / error toasts |
 | `createPlayerRenderScreen()` | PlayerRender with mouse-tracked rotation toggle — opened by `/demomenu playerrender` |
 | `createChartScreen()` | LineChart, BarChart, PieChart with shared options — opened by `/demomenu chart` |
+| `createGradientScreen()` | Linear (multi-stop), radial, and conic backgrounds + gradient text — opened by `/demomenu gradient` |
 
 ## DebugOverlay
 
